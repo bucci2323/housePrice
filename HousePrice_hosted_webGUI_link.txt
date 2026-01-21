@@ -1,0 +1,6 @@
+Name: MARTINS VICTOR MMADUABUCHI
+Matric Number: 22CH032030
+Machine Learning Algorithm Used: Linear Regression
+Model Persistence Method: Pickle
+Live URL: 
+GitHub Repository: 
